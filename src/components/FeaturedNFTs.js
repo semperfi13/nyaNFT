@@ -1,5 +1,5 @@
 import React from 'react';
-import './FeaturedNFTs.css';
+import './styles/FeaturedNFTs.css';
 import { nftCollections } from '../data/mockData';
 
 const FeaturedNFTs = ({ selectedCategory }) => {

@@ -6,6 +6,7 @@ export const nftCollections = [
     price: "250 HBAR",
     image: "https://images.unsplash.com/photo-1583225214464-9296029427aa?w=800&q=80",
     category: "art",
+    country: "Nigeria",
     description: "Portrait majestueux célébrant la royauté africaine"
   },
   {
@@ -15,6 +16,7 @@ export const nftCollections = [
     price: "180 HBAR",
     image: "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?w=800&q=80",
     category: "art",
+    country: "Ghana",
     description: "Masque traditionnel du peuple Akan"
   },
   {
@@ -24,6 +26,7 @@ export const nftCollections = [
     price: "320 HBAR",
     image: "https://images.unsplash.com/photo-1484876065684-b683cf17d276?w=800&q=80",
     category: "photography",
+    country: "Sénégal",
     description: "Capture d'une danse traditionnelle au crépuscule"
   },
   {
@@ -33,6 +36,7 @@ export const nftCollections = [
     price: "200 HBAR",
     image: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=800&q=80",
     category: "textile",
+    country: "Ghana",
     description: "Motifs traditionnels Kente en art numérique"
   },
   {
@@ -42,6 +46,7 @@ export const nftCollections = [
     price: "290 HBAR",
     image: "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80",
     category: "photography",
+    country: "Kenya",
     description: "Coucher de soleil sur la savane africaine"
   },
   {
@@ -51,6 +56,7 @@ export const nftCollections = [
     price: "350 HBAR",
     image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80",
     category: "art",
+    country: "Kenya",
     description: "Hommage aux guerriers Massaï"
   },
   {
@@ -60,6 +66,7 @@ export const nftCollections = [
     price: "275 HBAR",
     image: "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&q=80",
     category: "photography",
+    country: "Madagascar",
     description: "L'arbre de vie africain sous les étoiles"
   },
   {
@@ -69,6 +76,7 @@ export const nftCollections = [
     price: "220 HBAR",
     image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80",
     category: "music",
+    country: "Mali",
     description: "Visualisation des rythmes traditionnels"
   },
   {
@@ -78,6 +86,7 @@ export const nftCollections = [
     price: "310 HBAR",
     image: "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=800&q=80",
     category: "photography",
+    country: "Namibie",
     description: "Portrait d'une femme du peuple Himba"
   },
   {
@@ -87,6 +96,7 @@ export const nftCollections = [
     price: "195 HBAR",
     image: "https://images.unsplash.com/photo-1578301978162-7aae4d755744?w=800&q=80",
     category: "art",
+    country: "Ghana",
     description: "Symboles Adinkra réinterprétés"
   },
   {
@@ -96,6 +106,7 @@ export const nftCollections = [
     price: "240 HBAR",
     image: "https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=800&q=80",
     category: "photography",
+    country: "Sénégal",
     description: "Vie colorée des marchés africains"
   },
   {
@@ -105,6 +116,7 @@ export const nftCollections = [
     price: "380 HBAR",
     image: "https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?w=800&q=80",
     category: "art",
+    country: "Afrique du Sud",
     description: "Le roi de la savane en majesté"
   }
 ];
@@ -166,4 +178,62 @@ export const categories = [
   { id: 'photography', name: 'Photographie', icon: '📸' },
   { id: 'textile', name: 'Textile', icon: '🧵' },
   { id: 'music', name: 'Musique', icon: '🎵' }
+];
+
+export const africanCountries = [
+  'Tous les pays',
+  'Afrique du Sud',
+  'Algérie',
+  'Angola',
+  'Bénin',
+  'Botswana',
+  'Burkina Faso',
+  'Burundi',
+  'Cameroun',
+  'Cap-Vert',
+  'République centrafricaine',
+  'Comores',
+  'Congo',
+  'République démocratique du Congo',
+  'Côte d\'Ivoire',
+  'Djibouti',
+  'Égypte',
+  'Érythrée',
+  'Eswatini',
+  'Éthiopie',
+  'Gabon',
+  'Gambie',
+  'Ghana',
+  'Guinée',
+  'Guinée-Bissau',
+  'Guinée équatoriale',
+  'Kenya',
+  'Lesotho',
+  'Liberia',
+  'Libye',
+  'Madagascar',
+  'Malawi',
+  'Mali',
+  'Maroc',
+  'Maurice',
+  'Mauritanie',
+  'Mozambique',
+  'Namibie',
+  'Niger',
+  'Nigeria',
+  'Ouganda',
+  'Rwanda',
+  'São Tomé-et-Príncipe',
+  'Sénégal',
+  'Seychelles',
+  'Sierra Leone',
+  'Somalie',
+  'Soudan',
+  'Soudan du Sud',
+  'Tanzanie',
+  'Tchad',
+  'Togo',
+  'Tunisie',
+  'Zambie',
+  'Zimbabwe'
 ];

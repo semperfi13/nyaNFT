@@ -1,5 +1,5 @@
 import React from 'react';
-import './TopCreators.css';
+import './styles/TopCreators.css';
 import { topCreators } from '../data/mockData';
 
 const TopCreators = () => {

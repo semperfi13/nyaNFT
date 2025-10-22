@@ -1,5 +1,5 @@
 import React from 'react';
-import './Categories.css';
+import './styles/Categories.css';
 import { categories } from '../data/mockData';
 
 const Categories = ({ selectedCategory, setSelectedCategory }) => {

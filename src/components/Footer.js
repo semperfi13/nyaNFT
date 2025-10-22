@@ -1,5 +1,5 @@
 import React from 'react';
-import './Footer.css';
+import './styles/Footer.css';
 
 const Footer = () => {
   return (
@@ -15,9 +15,9 @@ const Footer = () => {
               La lumière de la culture africaine sur la blockchain
             </p>
             <div className="social-links">
-              <a href="#" className="social-link">Twitter</a>
-              <a href="#" className="social-link">Discord</a>
-              <a href="#" className="social-link">Instagram</a>
+              <a href="https://twitter.com" className="social-link" target="_blank" rel="noopener noreferrer">Twitter</a>
+              <a href="https://discord.com" className="social-link" target="_blank" rel="noopener noreferrer">Discord</a>
+              <a href="https://instagram.com" className="social-link" target="_blank" rel="noopener noreferrer">Instagram</a>
             </div>
           </div>
 
@@ -27,17 +27,17 @@ const Footer = () => {
               <li><a href="#explore">Explorer</a></li>
               <li><a href="#creators">Créateurs</a></li>
               <li><a href="#about">À propos</a></li>
-              <li><a href="#">Comment ça marche</a></li>
+              <li><a href="#how-it-works">Comment ça marche</a></li>
             </ul>
           </div>
 
           <div className="footer-section">
             <h3 className="footer-title">Ressources</h3>
             <ul className="footer-links">
-              <li><a href="#">Documentation</a></li>
-              <li><a href="#">Blog</a></li>
-              <li><a href="#">Support</a></li>
-              <li><a href="#">FAQ</a></li>
+              <li><a href="#documentation">Documentation</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#support">Support</a></li>
+              <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
 

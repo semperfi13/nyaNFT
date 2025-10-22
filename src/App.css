@@ -1,3 +1,8 @@
+/* Smooth scrolling - fallback handled in JavaScript for older browsers */
+html {
+  scroll-behavior: smooth;
+}
+
 .App {
   min-height: 100vh;
   background: #0a0a0a;
